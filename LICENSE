@@ -1,0 +1,55 @@
+AYAM NEKAT — PROPRIETARY LICENSE (NOT OPEN SOURCE)
+
+Copyright (c) 2026 ayamnekat.dev. All rights reserved.
+
+This is NOT an MIT, Apache, GPL, BSD, or any other open-source license.
+The software, source code, assets, design, branding, and documentation in
+this repository are proprietary.
+
+PARTIES
+  Developer:           ayamnekat.dev
+  License purchaser:   ayamnekat.id
+
+This license to use the Ayam Nekat software has been purchased by
+ayamnekat.id from the developer ayamnekat.dev. Ownership of the original
+authorship and copyright in the software remains with ayamnekat.dev unless
+a separate written assignment states otherwise. ayamnekat.id holds the
+purchased license to operate and use the software as described below.
+
+1. GRANT
+   ayamnekat.id may use, run, configure, and maintain this software for its
+   own operations as the licensed purchaser. ayamnekat.dev may continue to
+   develop, test, and maintain the software as the developer.
+
+2. PROHIBITED (WITHOUT PRIOR WRITTEN PERMISSION FROM ayamnekat.dev)
+   a. Selling, renting, sublicensing, trading, or otherwise transferring
+      this license or the software to any third party.
+   b. Publishing or distributing the source code, builds, assets, or copies
+      of the game to the public (including public GitHub, public npm,
+      marketplaces, app stores, forums, social media, or public websites)
+      except as required for ayamnekat.id's own licensed operation.
+   c. Re-licensing this work as MIT or any other open-source license.
+   d. Removing copyright notices or claiming authorship belonging to
+      ayamnekat.dev.
+   e. Public forks, unauthorized redistribution, or placing this work in
+      the public domain.
+
+3. THIRD-PARTY SOFTWARE
+   Dependencies (including Next.js, PixiJS, React, Tailwind CSS, Zustand,
+   and other npm packages) remain under their own licenses. This license
+   applies only to original Ayam Nekat code and assets.
+
+4. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO MERCHANTABILITY, FITNESS FOR A
+   PARTICULAR PURPOSE, AND NON-INFRINGEMENT. IN NO EVENT SHALL ayamnekat.dev
+   OR ayamnekat.id BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY
+   ARISING FROM THE USE OF THE SOFTWARE.
+
+5. TERMINATION
+   Any breach of section 2 automatically terminates the rights granted
+   under this license. Upon termination, use of unauthorized copies must
+   stop and those copies must be deleted.
+
+For permissions outside this license, contact ayamnekat.dev in writing.
+License purchase and commercial operation inquiries: ayamnekat.id.
